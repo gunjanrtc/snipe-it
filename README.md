@@ -98,3 +98,5 @@ The ERD is available [online here](https://drawsql.app/templates/snipe-it).
 
 > [!IMPORTANT]
 > **To report a security vulnerability, please email security@snipeitapp.com instead of using the issue tracker.**
+
+
